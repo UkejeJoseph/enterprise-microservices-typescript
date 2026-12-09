@@ -1,12 +1,9 @@
-# Provenance
+# Source attribution
 
-This portfolio edition was imported from
-[`SprocketBot/sprocket`](https://github.com/SprocketBot/sprocket) on
-29 September 2026. The upstream Git history was intentionally replaced by a
-single import commit to provide a clean baseline for subsequent portfolio
-development.
+This repository includes code from
+[`SprocketBot/sprocket`](https://github.com/SprocketBot/sprocket).
 
-The imported code remains available under its original MIT licence and retains
+The included code remains available under its original MIT licence and retains
 the copyright notice for SprocketBot. Modifications made in this portfolio
 edition are Copyright (c) 2026 Joseph Ukeje and are also released under the MIT
 licence.
